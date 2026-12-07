@@ -77,7 +77,7 @@ class MainActivity : Activity() {
             text = "Trafik Chat"; textSize = 20f; setTextColor(Color.WHITE); setTypeface(null, Typeface.BOLD)
         }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         bar.addView(Button(this).apply {
-            text = "Новый чат"
+            text = "Новый номер"
             setOnClickListener { newNumber() }
         })
         root.addView(bar)
@@ -127,9 +127,9 @@ class MainActivity : Activity() {
         adapter.notifyDataSetChanged()
         hint.visibility = if (items.isEmpty()) View.VISIBLE else View.GONE
         hint.text = if (!on)
-            "Чтобы показывать входящие сообщения WhatsApp здесь, разрешите Trafik Chat доступ к уведомлениям. Приложение сможет видеть текст уведомлений WhatsApp."
+            "Чтобы сообщения из WhatsApp приходили сюда, включите доступ к уведомлениям для Trafik Chat."
         else
-            "Пока чатов нет. Напишите человеку через «Новый чат» в WhatsApp. Когда он ответит и WhatsApp покажет уведомление, переписка появится здесь."
+            "Пока пусто. Когда вам напишут в WhatsApp, сообщение появится здесь."
     }
 
     private fun newNumber() {
